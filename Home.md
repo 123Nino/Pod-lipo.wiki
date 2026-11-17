@@ -1,4 +1,3 @@
-Welcome to the Pod-lipo wiki!
 ## VIZIJA
 Vizija najinega podjetja je na naraven način pomagati ljudem s pomočjo rastlin.
 ## OPIS IZDELKOV
