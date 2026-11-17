@@ -1,0 +1,7 @@
+Welcome to the Pod-lipo wiki!
+## VIZIJA
+Vizija najinega podjetja je na naraven način pomagati ljudem s pomočjo rastlin.
+## OPIS IZDELKOV
+Rstline so gojene ali pa travniške ročno nabrane ter posušene do ustrezne suhosti na temparaturi okoli 40 stopinj zato da ohranijo čim več arome in zdravilnih učinkov, ter tudi okusa v čajih, uporabljajo se za čaje, mazila in tinkture ter razna olja in mila.čaji so različni z različnimi mešanicami in z različnimi učinki, mazila so namenjena umivanju rok brez draženja kože ter izpuščajev, tinkture pa so narejene iz 70% alkohola ter raznih zelišč, kjer so namočene nekaj dni za boljši učinek, amenjena so zdravljenju ran in so nekatere primerne tudi za uralno uživanje v majhnih količinah ( največ nekaj ml v kombinaciji s neko drugo tekočino npr. čaj), olja pa so predvsem za blaženje raznih pikou žuželk, hitrejše celjenje ran, ter opekline, podobno kot mazila samo da so tudi za suho kožo in so narejene iz čebeljega voska, različnih zelišč, eteričnega olja, karitejevega ali kokosovega masla ter iz rastlinske maščobe. 
+## ZGODOVINA
+Zgodovina podjetja sega že kar nekaj let nazaj ko je babico začelo zanimati "Kako bi brez zdravnikov izboljševala zdravje človeka", zato se je začela učiti katere rastline imajo kakšen učinek kako in kdaj jih nabirati ter kakšne mešanice so mogoče. tako je najprej delala za bližnje, nato se je razširilo po vasi in po nekaj letih po celotni Sloveniji in sosednjih državah.
